@@ -1,0 +1,40 @@
+{
+    "aspect-ratio": "3:5",
+
+    "elements": [
+        {
+            "element-name": "rectangle",
+            "fractional-area": ["1", "1/5"],
+            "fractional-position": ["0", "0"],
+            "color": "#D62900"
+        },
+        
+        {
+            "element-name": "rectangle",
+            "fractional-area": ["1", "1/5"],
+            "fractional-position": ["0", "1/5"],
+            "color": "#FF9B55"
+        },
+        
+        {
+            "element-name": "rectangle",
+            "fractional-area": ["1", "1/5"],
+            "fractional-position": ["0", "2/5"],
+            "color": "#FFFFFF"
+        },
+        
+        {
+            "element-name": "rectangle",
+            "fractional-area": ["1", "1/5"],
+            "fractional-position": ["0", "3/5"],
+            "color": "#D461A6"
+        },
+
+        {
+            "element-name": "rectangle",
+            "fractional-area": ["1", "1/5"],
+            "fractional-position": ["0", "4/5"],
+            "color": "#A50062"
+        }
+    ]
+}
